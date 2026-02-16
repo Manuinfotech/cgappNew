@@ -1,0 +1,15 @@
+
+ RUN  v1.6.1 /app
+
+ ✓ src/components/Button.test.tsx  (5 tests) 158ms
+
+ Test Files  1 passed (1)
+      Tests  5 passed (5)
+   Start at  23:11:46
+   Duration  1.62s (transform 92ms, setup 106ms, collect 239ms, tests 158ms, environment 556ms, prepare 199ms)
+
+npm notice
+npm notice New minor version of npm available! 11.7.0 -> 11.10.0
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v11.10.0
+npm notice To update run: npm install -g npm@11.10.0
+npm notice
