@@ -1,0 +1,7 @@
+Navigating to app...
+Login screenshot taken
+Interacting using keyboard navigation...
+Typed email
+Typed password
+Pressed Enter
+Dashboard screenshot taken
